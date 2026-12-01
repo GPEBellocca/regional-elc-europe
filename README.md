@@ -60,8 +60,6 @@ Starting from `data/analytical_sample.csv`, the notebook reproduces the spatial 
 
 ## Citation
 
-If you use this replication material, please cite the paper:
+If you use this replication material or the EU-REC dataset, please cite the paper:
 
-> Bellocca, G. P., & Mwenda, K. M. (2026). Investigating Regional Electricity Consumption Across Europe: A Spatial Analysis. *Spatial Economic Analysis*, 1–17.  https://doi.org/10.1080/17421772.2026.2713736
-
-If you use the electricity consumption data, please also cite the EU-REC dataset: [doi:10.6084/m9.figshare.25864429](https://doi.org/10.6084/m9.figshare.25864429).
+> Bellocca, G. P., & Mwenda, K. M. (2026). Investigating Regional Electricity Consumption Across Europe: A Spatial Analysis. *Spatial Economic Analysis*, 1–17. https://doi.org/10.1080/17421772.2026.2713736
